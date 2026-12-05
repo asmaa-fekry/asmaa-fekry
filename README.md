@@ -8,7 +8,7 @@ HTML · CSS · JavaScript · React · React Router · Bootstrap · Vite · Git
 
 ## Projects
 
-**[Food delivery app](https://github.com/asmaa-fekry/Alamain-)** — React app with routing across 10 pages: home, restaurants, best foods, drinks, sweets, reviews, login/register and cart.
+**[Alamein Hotels & Resorts](https://github.com/asmaa-fekry/Alamain-)** — React app for hotels and resorts in Alamein: hotel listings, restaurant and drinks menus, cart, reviews and login/register pages.
 Tech: React 19, Vite, React Router, React Bootstrap, Framer Motion.
 
 **[Grand Egyptian Museum](https://github.com/asmaa-fekry/museum-project)** — museum landing page with a photo gallery and a small quiz game to pick the right artifact.
